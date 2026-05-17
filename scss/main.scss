@@ -1,0 +1,404 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    font-family: "Inter", sans-serif;
+}
+
+@mixin display {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+
+
+
+.container {
+    min-width: 1200px;
+    margin: 0px auto;
+    width: 100%;
+}
+
+nav {
+    margin-left: 100px;
+    padding: 30px 0px;
+
+
+
+    .container {
+        @include display();
+    }
+
+    .nav_left {
+        @include display();
+        gap: 40px;
+    }
+
+    .links {
+        @include display();
+        gap: 30px;
+    }
+
+    .btns {
+        border: none;
+        margin-right: 90px;
+
+    }
+
+    .btn1 {
+        border: none;
+        margin-right: 15px;
+
+    }
+
+    .btn2 {
+        padding: 14px 20px;
+        border-radius: 8px;
+        background-color: rgba(126, 58, 242, 1);
+        border: none;
+        color: rgba(255, 255, 255, 1);
+    }
+
+    li {
+        font-size: 16px;
+        font-weight: 500;
+        color: rgba(17, 25, 40, 1);
+    }
+}
+
+.hero {
+
+    .container {
+        @include display()
+    }
+
+    .hero_Info {
+        margin-left: 80px;
+    }
+
+    .hero_Info h1 {
+        font-size: 60px;
+        font-weight: 9000;
+        line-height: 60px;
+        width: 550px;
+        height: 120px;
+        color: rgba(17, 25, 40, 1);
+        margin-bottom: 25px;
+    }
+
+    .hero_Info p {
+        font-size: 20px;
+        font-weight: 400;
+        color: rgba(107, 114, 128, 1);
+        width: 700px;
+        margin-bottom: 20px;
+    }
+
+    .hero_Info button {
+        padding: 14px 20px;
+        border-radius: 8px;
+        background-color: white;
+        border: none;
+        color: rgba(126, 58, 242, 1);
+        transition: all 0.3s ease;
+        cursor: pointer;
+
+        &:hover {
+            background-color: rgba(126, 58, 242, 1);
+            color: white;
+        }
+    }
+
+    .hero_Img img {
+        width: 750px;
+        overflow: hidden;
+    }
+}
+
+main {
+    .container {
+        .Brands {
+            display: flex;
+            gap: 110px;
+            margin-left: 80px;
+            margin-top: 100px;
+            margin-bottom: 200px;
+
+        }
+    }
+}
+
+.Two {
+    margin-bottom: 350px;
+
+
+    .Two_info {
+        margin-left: 80px;
+        position: relative;
+    }
+
+    .Two_info h3 {
+        font-size: 18px;
+        font-weight: 500;
+        color: rgba(126, 58, 242, 1);
+        margin-bottom: 15px;
+        width: 200px;
+        height: 20px;
+    }
+
+    .Two_info h1 {
+        font-size: 36px;
+        font-weight: 800;
+        color: rgba(17, 25, 40, 1);
+        width: 630px;
+        height: 90px;
+        line-height: 50px;
+        margin-bottom: 15px;
+    }
+
+    .Two_info p {
+        width: 620px;
+        height: 60px;
+        font-size: 20px;
+        font-weight: 300;
+        color: rgba(107, 114, 128, 1);
+        line-height: 25px;
+        margin-bottom: 100px;
+
+    }
+
+    .TWO_box {
+
+        width: 245px;
+        height: 150px;
+    }
+
+    .Two_IMG {
+        position: relative;
+    }
+
+    .TWO_box:nth-child(1) {
+        position: absolute;
+        left: 800px;
+        bottom: 165px;
+
+
+
+    }
+
+    .TWO_box:nth-child(2) {
+        position: absolute;
+        left: 1150px;
+        bottom: 165px;
+
+    }
+
+    .TWO_box:nth-child(3) {
+        position: absolute;
+        left: 800px;
+        bottom: -10px;
+
+    }
+
+    .TWO_box:nth-child(4) {
+        position: absolute;
+        margin-left: 1150px;
+        bottom: -10px;
+
+    }
+
+    .two_h2 {
+        font-size: 16px;
+        font-weight: 500;
+        color: rgba(126, 58, 242, 1);
+        margin-bottom: 20px;
+        position: absolute;
+        bottom: -85px;
+
+    }
+
+
+    .two__h2 {
+        font-size: 16px;
+        font-weight: 500;
+        color: rgba(126, 58, 242, 1);
+        position: absolute;
+        bottom: -115px;
+
+    }
+
+
+
+}
+
+.Three {
+    .container {
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+
+        .Three_INFO h1 {
+            font-size: 36px;
+            font-weight: 800;
+            color: rgba(17, 25, 40, 1);
+            margin-bottom: 20px;
+            width: 610px;
+            height: 50px;
+
+        }
+
+        .Three_INFO p {
+            width: 590px;
+            height: 90px;
+            font-size: 20px;
+            font-weight: 400;
+            color: rgba(107, 114, 128, 1);
+
+        }
+
+        .three_check {
+            margin-bottom: 35px;
+        }
+
+        .check {
+            display: flex;
+            align-items: center;
+            line-height: 40px;
+            // width: 600px;
+            // height: 138px;
+
+        }
+
+        .three_check h3 {
+            font-size: 16px;
+            font-weight: 500;
+            color: rgba(17, 25, 40, 1);
+            margin-left: 10px;
+        }
+
+        .Three_IMG img {
+            width: 600px;
+            height: 435px;
+        }
+    }
+}
+
+.Four {
+    text-align: center;
+    margin-top: 150px;
+    line-height: 50px;
+}
+
+.Four h1 {
+    font-size: 36px;
+    font-weight: 800;
+    color: rgba(17, 25, 40, 1);
+}
+
+.Four p {
+    font-size: 20px;
+    font-weight: 400;
+    color: rgba(107, 114, 128, 1);
+}
+
+.Four button {
+    padding: 12px 22px;
+    border-radius: 8px;
+    border-radius: 8px;
+    border: none;
+    background-color: white;
+    border: none;
+    color: rgba(126, 58, 242, 1);
+    transition: all 0.3s ease;
+    cursor: pointer;
+    margin-bottom: 150px;
+    transition: all 0.3s ease;
+
+    &:hover {
+        background-color: rgba(126, 58, 242, 1);
+        color: white;
+    }
+}
+
+.Five {
+    margin-bottom: 80px;
+
+    .Five__card {
+        display: flex;
+        justify-content: space-around;
+    }
+
+    ul {
+        li {
+            font-size: 16px;
+            font-weight: 400;
+            line-height: 40px;
+            color: rgba(107, 114, 128, 1);
+        }
+    }
+
+    .five_crads {
+        h3 {
+            font-size: 14px;
+            font-weight: 600;
+            color: rgba(17, 25, 40, 1);
+            margin-bottom: 15px;
+        }
+    }
+
+
+
+
+
+
+
+
+}
+
+footer {
+
+    img {
+        margin-left: 670px;
+        margin-bottom: 22px;
+    }
+
+    h3 {
+        font-size: 16px;
+        font-weight: 400;
+        color: rgba(107, 114, 128, 1);
+        text-align: center;
+        margin-bottom: 25px;
+    }
+
+    .f_icon {
+
+        display: flex;
+        align-items: center;
+        margin-left: 47%;
+
+
+
+
+        i {
+            width: 24px;
+            height: 24px;
+
+        }
+    }
+
+
+
+
+
+
+
+}
